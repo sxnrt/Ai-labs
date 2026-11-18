@@ -81,4 +81,3 @@ python3 scripts/evaluate_latency.py
 | **E2** | `yolov8s.pt` | 800 px | 0.879 | 0.689 | **0.750** | 0.388 | 9.3 ms / image |
 
 Full per-class breakdowns, Precision-Recall curves, and the 10-case error gallery are documented in [`reports/lab03-report.md`](https://www.google.com/search?q=reports/lab03-report.md).
-
