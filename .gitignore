@@ -1,0 +1,14 @@
+# Веса моделей PyTorch / YOLO
+*.pt
+
+# # Датасеты и исходные архивы
+# Construction-Site-Safety-PPE-Detection/
+# source_files/
+
+# Логи и результаты обучения
+runs/
+
+# Системное и кэш
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,13 @@
+path: Construction-Site-Safety-PPE-Detection/css-data
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: hardhat
+  1: mask
+  2: no-hardhat
+  3: no-mask
+  4: no-safety vest
+  5: person
+  6: safety vest
