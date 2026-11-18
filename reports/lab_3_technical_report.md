@@ -91,7 +91,7 @@ metrics = model.val(data="configs/ppe.yaml", split="test")
 *   `person`: mAP50 = 0.795
 
 #### Кривая Precision-Recall для модели E2
-![Кривая Precision-Recall для модели E2](figures/BoxPr_curve.png)
+![Кривая Precision-Recall для модели E2](figures/BoxPR_curve.png)
 #### Нормированная матрица ошибок для модели E2
 ![Нормированная матрица ошибок для модели E2](figures/confusion_matrix_normalized.png)
 
