@@ -1,7 +1,9 @@
 *.pt
+lab3
+__pycache__/
 
-__pycache__
-
-
+venv
+.ipynb_checkpoints/
+.pytest_cache/
 rubert
 
