@@ -1,0 +1,128 @@
+{
+  "regex_covered_classes": {
+    "micro_precision": 1.0,
+    "micro_recall": 1.0,
+    "micro_f1": 1.0,
+    "macro_f1": 1.0,
+    "total_fn": 0,
+    "fn_by_class": {
+      "ИДЕНТИФИКАТОР": 0,
+      "ПОЧТА": 0,
+      "ТЕЛЕФОН": 0
+    },
+    "per_class": {
+      "ИДЕНТИФИКАТОР": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "ПОЧТА": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "ТЕЛЕФОН": {
+        "tp": 25,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 25
+      }
+    },
+    "type_confusion": {},
+    "boundary_errors_by_class": {}
+  },
+  "rubert_all_classes": {
+    "micro_precision": 0.9737,
+    "micro_recall": 0.9867,
+    "micro_f1": 0.9801,
+    "macro_f1": 0.9803,
+    "total_fn": 2,
+    "fn_by_class": {
+      "ВОЗРАСТ": 0,
+      "ДАТА": 0,
+      "ИМЯ": 0,
+      "МЕСТО": 2,
+      "ОРГАНИЗАЦИЯ": 0,
+      "ТЕЛЕФОН": 0
+    },
+    "per_class": {
+      "ВОЗРАСТ": {
+        "tp": 25,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 25
+      },
+      "ДАТА": {
+        "tp": 25,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 25
+      },
+      "ИМЯ": {
+        "tp": 25,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 25
+      },
+      "МЕСТО": {
+        "tp": 23,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.92,
+        "recall": 0.92,
+        "f1": 0.92,
+        "support": 25
+      },
+      "ОРГАНИЗАЦИЯ": {
+        "tp": 25,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.9259,
+        "recall": 1.0,
+        "f1": 0.9615,
+        "support": 25
+      },
+      "ТЕЛЕФОН": {
+        "tp": 25,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 25
+      }
+    },
+    "type_confusion": {
+      "МЕСТО->ОРГАНИЗАЦИЯ": 2
+    },
+    "boundary_errors_by_class": {
+      "МЕСТО": 2
+    }
+  },
+  "rubert_token_accuracy_aux": 0.9982,
+  "rubert_bootstrap_micro_f1_95ci": {
+    "mean": 0.9803,
+    "ci95_low": 0.9508,
+    "ci95_high": 1.0
+  }
+}
