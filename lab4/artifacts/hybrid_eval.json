@@ -1,0 +1,683 @@
+{
+  "model_dir": "artifacts/rubert/best_model",
+  "merge": "union of (start, end, label) before masking",
+  "test": {
+    "records": 31,
+    "scores": {
+      "rubert": {
+        "micro_precision": 1.0,
+        "micro_recall": 1.0,
+        "micro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "total_fn": 0,
+        "fn_by_class": {
+          "ВОЗРАСТ": 0,
+          "ДАТА": 0,
+          "ИДЕНТИФИКАТОР": 0,
+          "ИМЯ": 0,
+          "МЕСТО": 0,
+          "ОРГАНИЗАЦИЯ": 0,
+          "ПОЧТА": 0,
+          "ТЕЛЕФОН": 0
+        },
+        "per_class": {
+          "ВОЗРАСТ": {
+            "tp": 25,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 25
+          },
+          "ДАТА": {
+            "tp": 25,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 25
+          },
+          "ИДЕНТИФИКАТОР": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ИМЯ": {
+            "tp": 25,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 25
+          },
+          "МЕСТО": {
+            "tp": 25,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 25
+          },
+          "ОРГАНИЗАЦИЯ": {
+            "tp": 25,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 25
+          },
+          "ПОЧТА": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ТЕЛЕФОН": {
+            "tp": 25,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 25
+          }
+        },
+        "type_confusion": {},
+        "boundary_errors_by_class": {}
+      },
+      "regex": {
+        "micro_precision": 1.0,
+        "micro_recall": 0.1667,
+        "micro_f1": 0.2857,
+        "macro_precision": 0.1667,
+        "macro_recall": 0.1667,
+        "macro_f1": 0.1667,
+        "total_fn": 125,
+        "fn_by_class": {
+          "ВОЗРАСТ": 25,
+          "ДАТА": 25,
+          "ИДЕНТИФИКАТОР": 0,
+          "ИМЯ": 25,
+          "МЕСТО": 25,
+          "ОРГАНИЗАЦИЯ": 25,
+          "ПОЧТА": 0,
+          "ТЕЛЕФОН": 0
+        },
+        "per_class": {
+          "ВОЗРАСТ": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 25
+          },
+          "ДАТА": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 25
+          },
+          "ИДЕНТИФИКАТОР": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ИМЯ": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 25
+          },
+          "МЕСТО": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 25
+          },
+          "ОРГАНИЗАЦИЯ": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 25
+          },
+          "ПОЧТА": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ТЕЛЕФОН": {
+            "tp": 25,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 25
+          }
+        },
+        "type_confusion": {},
+        "boundary_errors_by_class": {}
+      },
+      "hybrid": {
+        "micro_precision": 1.0,
+        "micro_recall": 1.0,
+        "micro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "total_fn": 0,
+        "fn_by_class": {
+          "ВОЗРАСТ": 0,
+          "ДАТА": 0,
+          "ИДЕНТИФИКАТОР": 0,
+          "ИМЯ": 0,
+          "МЕСТО": 0,
+          "ОРГАНИЗАЦИЯ": 0,
+          "ПОЧТА": 0,
+          "ТЕЛЕФОН": 0
+        },
+        "per_class": {
+          "ВОЗРАСТ": {
+            "tp": 25,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 25
+          },
+          "ДАТА": {
+            "tp": 25,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 25
+          },
+          "ИДЕНТИФИКАТОР": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ИМЯ": {
+            "tp": 25,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 25
+          },
+          "МЕСТО": {
+            "tp": 25,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 25
+          },
+          "ОРГАНИЗАЦИЯ": {
+            "tp": 25,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 25
+          },
+          "ПОЧТА": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ТЕЛЕФОН": {
+            "tp": 25,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 25
+          }
+        },
+        "type_confusion": {},
+        "boundary_errors_by_class": {}
+      }
+    },
+    "hybrid_vs_rubert": {
+      "added_tp": [],
+      "added_fp": [],
+      "delta_fp": 0,
+      "delta_fn": 0,
+      "delta_recall_pp": 0.0,
+      "delta_fp_by_class": {
+        "ИМЯ": 0,
+        "ДАТА": 0,
+        "ТЕЛЕФОН": 0,
+        "ПОЧТА": 0,
+        "ИДЕНТИФИКАТОР": 0,
+        "МЕСТО": 0,
+        "ОРГАНИЗАЦИЯ": 0,
+        "ВОЗРАСТ": 0
+      },
+      "extra_masked_gold_characters": 0,
+      "extra_masked_outside_gold_characters": 0,
+      "masked_examples": []
+    }
+  },
+  "challenge": {
+    "records": 12,
+    "scores": {
+      "rubert": {
+        "micro_precision": 0.5455,
+        "micro_recall": 0.75,
+        "micro_f1": 0.6316,
+        "macro_precision": 0.6222,
+        "macro_recall": 0.7778,
+        "macro_f1": 0.6833,
+        "total_fn": 2,
+        "fn_by_class": {
+          "ВОЗРАСТ": 0,
+          "ДАТА": 0,
+          "ИДЕНТИФИКАТОР": 2,
+          "ИМЯ": 0,
+          "МЕСТО": 0,
+          "ОРГАНИЗАЦИЯ": 0,
+          "ПОЧТА": 0,
+          "ТЕЛЕФОН": 0
+        },
+        "per_class": {
+          "ВОЗРАСТ": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ДАТА": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ИДЕНТИФИКАТОР": {
+            "tp": 1,
+            "fp": 4,
+            "fn": 2,
+            "precision": 0.2,
+            "recall": 0.3333,
+            "f1": 0.25,
+            "support": 3
+          },
+          "ИМЯ": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "МЕСТО": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ОРГАНИЗАЦИЯ": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ПОЧТА": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "ТЕЛЕФОН": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.6667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 2
+          }
+        },
+        "type_confusion": {},
+        "boundary_errors_by_class": {
+          "ИДЕНТИФИКАТОР": 2
+        }
+      },
+      "regex": {
+        "micro_precision": 0.7273,
+        "micro_recall": 1.0,
+        "micro_f1": 0.8421,
+        "macro_precision": 0.8,
+        "macro_recall": 1.0,
+        "macro_f1": 0.8571,
+        "total_fn": 0,
+        "fn_by_class": {
+          "ВОЗРАСТ": 0,
+          "ДАТА": 0,
+          "ИДЕНТИФИКАТОР": 0,
+          "ИМЯ": 0,
+          "МЕСТО": 0,
+          "ОРГАНИЗАЦИЯ": 0,
+          "ПОЧТА": 0,
+          "ТЕЛЕФОН": 0
+        },
+        "per_class": {
+          "ВОЗРАСТ": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ДАТА": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ИДЕНТИФИКАТОР": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "ИМЯ": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "МЕСТО": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ОРГАНИЗАЦИЯ": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ПОЧТА": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "ТЕЛЕФОН": {
+            "tp": 2,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.4,
+            "recall": 1.0,
+            "f1": 0.5714,
+            "support": 2
+          }
+        },
+        "type_confusion": {},
+        "boundary_errors_by_class": {}
+      },
+      "hybrid": {
+        "micro_precision": 0.5333,
+        "micro_recall": 1.0,
+        "micro_f1": 0.6957,
+        "macro_precision": 0.6095,
+        "macro_recall": 1.0,
+        "macro_f1": 0.7238,
+        "total_fn": 0,
+        "fn_by_class": {
+          "ВОЗРАСТ": 0,
+          "ДАТА": 0,
+          "ИДЕНТИФИКАТОР": 0,
+          "ИМЯ": 0,
+          "МЕСТО": 0,
+          "ОРГАНИЗАЦИЯ": 0,
+          "ПОЧТА": 0,
+          "ТЕЛЕФОН": 0
+        },
+        "per_class": {
+          "ВОЗРАСТ": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ДАТА": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ИДЕНТИФИКАТОР": {
+            "tp": 3,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.4286,
+            "recall": 1.0,
+            "f1": 0.6,
+            "support": 3
+          },
+          "ИМЯ": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "МЕСТО": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ОРГАНИЗАЦИЯ": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "ПОЧТА": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "ТЕЛЕФОН": {
+            "tp": 2,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.4,
+            "recall": 1.0,
+            "f1": 0.5714,
+            "support": 2
+          }
+        },
+        "type_confusion": {},
+        "boundary_errors_by_class": {
+          "ИДЕНТИФИКАТОР": 2
+        }
+      }
+    },
+    "hybrid_vs_rubert": {
+      "added_tp": [
+        {
+          "id": "challenge_04",
+          "start": 18,
+          "end": 35,
+          "label": "ИДЕНТИФИКАТОР",
+          "text": "полис 0000 000001"
+        },
+        {
+          "id": "challenge_05",
+          "start": 21,
+          "end": 41,
+          "label": "ИДЕНТИФИКАТОР",
+          "text": "паспорт 00 00 000010"
+        }
+      ],
+      "added_fp": [
+        {
+          "id": "challenge_09",
+          "start": 22,
+          "end": 37,
+          "label": "ТЕЛЕФОН",
+          "text": "8 000 000 00 01"
+        },
+        {
+          "id": "challenge_11",
+          "start": 27,
+          "end": 42,
+          "label": "ТЕЛЕФОН",
+          "text": "8 000 000 00 03"
+        }
+      ],
+      "delta_fp": 2,
+      "delta_fn": -2,
+      "delta_recall_pp": 25.0,
+      "delta_fp_by_class": {
+        "ИМЯ": 0,
+        "ДАТА": 0,
+        "ТЕЛЕФОН": 2,
+        "ПОЧТА": 0,
+        "ИДЕНТИФИКАТОР": 0,
+        "МЕСТО": 0,
+        "ОРГАНИЗАЦИЯ": 0,
+        "ВОЗРАСТ": 0
+      },
+      "extra_masked_gold_characters": 14,
+      "extra_masked_outside_gold_characters": 0,
+      "masked_examples": [
+        {
+          "id": "challenge_04",
+          "before": "Запрошена сверка: полис 0000 000001.",
+          "rubert_masked": "Запрошена сверка: полис [ИДЕНТИФИКАТОР].",
+          "hybrid_masked": "Запрошена сверка: [ИДЕНТИФИКАТОР]."
+        },
+        {
+          "id": "challenge_05",
+          "before": "В направлении указан паспорт 00 00 000010.",
+          "rubert_masked": "В направлении указан паспорт [ИДЕНТИФИКАТОР].",
+          "hybrid_masked": "В направлении указан [ИДЕНТИФИКАТОР]."
+        },
+        {
+          "id": "challenge_09",
+          "before": "Код режима симулятора 8 000 000 00 01. Настройки восстановлены.",
+          "rubert_masked": "Код режима симулятора [ИДЕНТИФИКАТОР]. Настройки восстановлены.",
+          "hybrid_masked": "Код режима симулятора [ИДЕНТИФИКАТОР]. Настройки восстановлены."
+        },
+        {
+          "id": "challenge_11",
+          "before": "Регистрация серии реагента 8 000 000 00 03 завершена.",
+          "rubert_masked": "Регистрация серии реагента [ИДЕНТИФИКАТОР] завершена.",
+          "hybrid_masked": "Регистрация серии реагента [ИДЕНТИФИКАТОР] завершена."
+        }
+      ]
+    }
+  }
+}
